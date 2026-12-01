@@ -1,6 +1,6 @@
 # Lenteura
 
-\<p align="center"> \<strong>A smart platform for used cooking oil collection, monitoring, and digital value management.\</strong> \</p>
+<p align="center"> \<strong>A smart platform for used cooking oil collection, monitoring, and digital value management.\</strong> \</p>
 
 Lenteura is an integrated platform designed to make used cooking oil (UCO) collection more accessible, organized, and rewarding. By connecting users with smart collection stations, Lenteura transforms used cooking oil deposits into digital value while supporting station monitoring and collection operations.
 
@@ -123,11 +123,11 @@ The CuantaBox deposit process is designed to provide a simple and structured tra
 
 #### User Profile & Settings
 
-![User Profile Settings](docs/images/profile-settings.jpeg)
+![User Profile Settings](docs/images/user-profile-settings.jpeg)
 
 #### Pocket
 
-![User Pocket](docs/images/deposit-token.jpeg)
+![User Pocket](docs/images/deposit-pocket.jpeg)
 
 #### Activity History
 

@@ -1,106 +1,313 @@
 # Lenteura
 
-Lenteura merupakan prototype web responsif untuk demo integrasi Pertamina BioDrop. Aplikasi ini menggunakan in-memory mock store, sehingga data akan kembali ke seed awal ketika backend dimulai ulang.
+\<p align="center"> \<strong>A smart platform for used cooking oil collection, monitoring, and digital value management.\</strong> \</p>
 
-## Requirements
+Lenteura is an integrated platform designed to make used cooking oil (UCO) collection more accessible, organized, and rewarding. By connecting users with smart collection stations, Lenteura transforms used cooking oil deposits into digital value while supporting station monitoring and collection operations.
+
+The ecosystem consists of a user-facing application and an administrative dashboard for monitoring collection stations, maintenance conditions, and pickup requests.
+
+---
+
+## Overview
+
+Lenteura provides a digital ecosystem for used cooking oil collection through **CuantaBox**, a smart collection station designed to measure deposited oil and convert its volume into digital balance.
+
+Users can register, deposit used cooking oil, track their balance, locate nearby stations, and request door-to-door collection. Administrators and technicians can monitor station availability, device conditions, tank capacity, and collection requests through a web dashboard.
+
+The platform aims to encourage sustainable waste management by providing a more convenient, transparent, and rewarding way to collect used cooking oil.
+
+---
+
+## System Ecosystem
+
+### User Application
+
+The user application provides access to deposit transactions, digital balance, collection stations, and pickup services.
+
+**Features:**
+
+- User registration and authentication
+- Personal dashboard
+- Deposit token / PIN
+- Used cooking oil deposit workflow
+- Volume measurement and balance conversion
+- Digital wallet (Pocket)
+- Transaction history
+- Station locator
+- Door-to-door pickup requests
+- Balance withdrawal
+- Promotional information
+- Profile and application settings
+
+### Admin & Technician Dashboard
+
+The web dashboard supports operational monitoring and management of collection stations and pickup activities.
+
+**Features:**
+
+- Collection station availability
+- Device condition monitoring
+- Station status indicators
+- Tank capacity monitoring
+- Maintenance monitoring
+- Pickup request overview
+- Pickup request location and contact information
+- Device tracking
+- Operational coordination
+
+---
+
+## Key Features
+
+| Feature                    | Description                                                              |
+| -------------------------- | ------------------------------------------------------------------------ |
+| **Dashboard**              | Overview of user activities, balance, and relevant information.          |
+| **Pocket**                 | Digital balance interface for managing deposit rewards.                  |
+| **Deposit Token**          | PIN or token used to identify and authorize deposit transactions.        |
+| **Oil Deposit**            | Deposit workflow through the CuantaBox collection station.               |
+| **Volume Measurement**     | Measures deposited used cooking oil volume.                              |
+| **Balance Conversion**     | Converts measured oil volume into corresponding digital value.           |
+| **Station Locator**        | Displays collection stations and helps users locate nearby facilities.   |
+| **Activity History**       | Records deposit and account activities.                                  |
+| **Withdraw**               | Provides access to digital balance withdrawal.                           |
+| **Door-to-Door Pickup**    | Allows users to request used cooking oil collection from their location. |
+| **Device Monitoring**      | Monitors the availability and condition of collection stations.          |
+| **Maintenance Monitoring** | Identifies stations requiring maintenance or operational attention.      |
+
+---
+
+## Deposit Workflow
+
+The CuantaBox deposit process is designed to provide a simple and structured transaction experience.
+
+1. **Account Registration / Login**
+   Users register or log in to their account.
+
+2. **Deposit Identification**
+   Users obtain their PIN or deposit token.
+
+3. **Start Deposit**
+   Users initiate the deposit process at the CuantaBox station.
+
+4. **Pour Used Cooking Oil**
+   Users pour used cooking oil into the designated container.
+
+5. **Close the Station Door**
+   Users complete the deposit process by closing the station door.
+
+6. **Volume Measurement**
+   The system measures the deposited oil volume.
+
+7. **Balance Conversion**
+   The measured volume is converted into digital balance.
+
+8. **Transaction Result**
+   Users review the deposit result and updated balance.
+
+9. **Receipt Option**
+   Users can choose whether to print a transaction receipt.
+
+---
+
+## Application Preview
+
+### User Application
+
+#### Dashboard
+
+\docs/images/user-dashboard.jpeg
+
+#### Authentication
+
+\docs/images/authentication.jpeg
+
+#### User Profile & Settings
+
+\docs/images/user-profile-settings.jpeg
+
+#### Pocket
+
+\docs/images/deposit-token.jpeg
+
+#### Activity History
+
+\docs/images/pocket-history.jpeg
+
+#### Station Locator
+
+\docs/images/station-map.jpeg
+
+---
+
+### Admin & Technician Dashboard
+
+#### Monitoring Dashboard
+
+\docs/images/admin-dashboard.jpeg
+
+#### Station Monitoring
+
+\docs/images/station-monitoring.jpeg
+
+#### Pickup Request Management
+
+\docs/images/pickup-management.jpeg
+
+#### Customers
+
+\docs/images/customers.jpeg
+
+---
+
+## Technology Stack
+
+### Frontend
+
+- React
+- Vite
+- JavaScript
+- HTML & CSS
+
+### Backend
+
+- Node.js
+- REST API
+- JavaScript
+
+### Development Tools
+
+- npm
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+## Project Structure
+
+```text
+Lenteura/
+├── backend/
+│   ├── src/
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   ├── repositories/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── app.js
+│   ├── package.json
+│   └── package-lock.json
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── index.html
+│   ├── vite.config.js
+│   ├── package.json
+│   └── package-lock.json
+│
+├── docs/
+│   └── images/
+│       └── application screenshots
+│
+├── .gitignore
+├── package-lock.json
+└── README.md
+```
+
+---
+
+## Getting Started
+
+Follow these steps to run Lenteura locally.
+
+### Prerequisites
 
 - Node.js
 - npm
 
-## Menjalankan Aplikasi
+### 1. Clone the Repository
 
-Aplikasi membutuhkan backend dan frontend yang berjalan secara bersamaan pada dua terminal terpisah.
+```bash
+git clone https://github.com/yolanda-oktafia/Lenteura.git
+cd Lenteura
+```
 
-### 1. Menjalankan Backend
+### 2. Install Backend Dependencies
 
-Buka terminal pada folder project, kemudian:
+Open a terminal:
 
 ```bash
 cd backend
 npm install
+```
+
+### 3. Run the Backend
+
+```bash
 npm run dev
 ```
 
-Backend tersedia di:
+The backend API runs at:
 
-- REST API: http://localhost:4000/api
-- Health Check: http://localhost:4000/api/health
+```text
+http://localhost:4000
+```
 
-### 2. Menjalankan Frontend
+### 4. Install Frontend Dependencies
 
-Buka terminal baru pada folder project, kemudian:
+Open another terminal from the project root:
 
 ```bash
 cd frontend
 npm install
-npm run dev
 ```
 
-Frontend tersedia di:
-
-http://localhost:5173
-
-## Akun Demo
-
-**Penyetor**
-
-- Email: `user@setorminyak.id`
-- Password: `demo123`
-
-**Administrator**
-
-- Email: `admin@setorminyak.id`
-- Password: `demo123`
-
-## Fitur Prototype
-
-- Registrasi dan login menggunakan mock token
-- Dashboard ringkasan saldo dan transaksi
-- Penarikan saldo dengan minimum Rp10.000
-- Jadwal jemput minyak dengan minimum 10 liter
-- Riwayat transaksi
-- Panel administrator
-- Telemetry perangkat
-- Alert kapasitas
-- Penugasan petugas
-- Perubahan status penjemputan
-- Polling status perangkat setiap 10 detik
-
-## Reset Data Demo
-
-Data prototype tersimpan di memori backend dan tidak menggunakan persistensi database. Untuk mengembalikan data ke seed awal:
-
-1. Buka terminal backend.
-2. Tekan `Ctrl + C` untuk menghentikan backend.
-3. Jalankan kembali:
+### 5. Run the Frontend
 
 ```bash
 npm run dev
 ```
 
-4. Reload halaman aplikasi di browser.
-5. Login kembali menggunakan akun demo.
+The frontend development server runs at:
 
-Data demo akan kembali ke seed awal setelah backend direstart. Token sesi sebelumnya juga tidak berlaku.
+```text
+http://localhost:5173
+```
 
-## Feedback & Bug Report
+Open the frontend URL in your browser to access Lenteura.
 
-Project ini masih dalam tahap development dan belum merupakan versi production.
+---
 
-Silakan mencoba aplikasi dan memberikan feedback terkait:
+## Development Notes
 
-- Tampilan UI/UX
-- Kemudahan navigasi
-- Bug atau error
-- Fitur yang membingungkan
-- Saran pengembangan
+The current development version uses a mock data implementation for selected backend functionality.
 
-Jika menemukan bug, sertakan:
+Data stored in the in-memory mock store may reset when the backend server restarts. This implementation is intended for development, testing, and UI demonstration purposes.
 
-1. Halaman atau fitur yang mengalami masalah
-2. Langkah untuk mereproduksi masalah
-3. Screenshot jika memungkinkan
-4. Hasil yang diharapkan
-5. Hasil aktual yang terjadi
+---
 
-Terima kasih telah membantu mencoba dan memberikan feedback untuk Lenteura!
+## Project Goals
+
+- Encourage responsible used cooking oil disposal.
+- Provide accessible collection stations.
+- Integrate smart collection devices with digital services.
+- Simplify the deposit and measurement process.
+- Convert deposited oil volume into digital value.
+- Improve transparency and transaction tracking.
+- Support station maintenance and operational monitoring.
+- Facilitate door-to-door collection services.
+
+---
+
+## Project Status
+
+Lenteura is currently under development.
+
+The project includes a frontend application and backend API, with ongoing development focused on user deposit workflows, digital balance management, collection station monitoring, and pickup operations.
+
+---
+
+## Contributors
+
+Developed as part of the **Lenteura project**.

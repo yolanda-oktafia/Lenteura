@@ -115,27 +115,27 @@ The CuantaBox deposit process is designed to provide a simple and structured tra
 
 #### Dashboard
 
-\docs/images/user-dashboard.jpeg
+![User Dashboard](docs/images/user-dashboard.jpeg)
 
 #### Authentication
 
-\docs/images/authentication.jpeg
+![Authentication](docs/images/authentication.jpeg)
 
 #### User Profile & Settings
 
-\docs/images/user-profile-settings.jpeg
+![User Profile Settings](docs/images/profile-settings.jpeg)
 
 #### Pocket
 
-\docs/images/deposit-token.jpeg
+![User Pocket](docs/images/deposit-token.jpeg)
 
 #### Activity History
 
-\docs/images/pocket-history.jpeg
+![User Pocket History](docs/images/pocket-history.jpeg)
 
 #### Station Locator
 
-\docs/images/station-map.jpeg
+![User Station Map](docs/images/station-map.jpeg)
 
 ---
 
@@ -143,19 +143,19 @@ The CuantaBox deposit process is designed to provide a simple and structured tra
 
 #### Monitoring Dashboard
 
-\docs/images/admin-dashboard.jpeg
+![Admin Dashboard](docs/images/admin-dashboard.jpeg)
 
 #### Station Monitoring
 
-\docs/images/station-monitoring.jpeg
+![Admin Station Monitoring](docs/images/station-monitoring.jpeg)
 
 #### Pickup Request Management
 
-\docs/images/pickup-management.jpeg
+![Admin Pickup Management](docs/images/pickup-management.jpeg)
 
 #### Customers
 
-\docs/images/customers.jpeg
+![Admin Customers Management](docs/images/customers.jpeg)
 
 ---
 
